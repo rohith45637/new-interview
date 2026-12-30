@@ -12,51 +12,52 @@
   <line x1="36" y1="60" x2="1152" y2="60" stroke="#C58B62" stroke-width="1.25"/>
 
   <!-- Architecture Nodes -->
-  <rect x="42" y="92" width="330" height="290" rx="12" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
-  <rect x="36" y="86" width="330" height="290" rx="12" fill="#151515" stroke="#C58B62" stroke-width="2.25"/>
+  <rect x="42" y="92" width="320" height="290" rx="12" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="36" y="86" width="320" height="290" rx="12" fill="#151515" stroke="#C58B62" stroke-width="2.25"/>
   <rect x="36" y="102" width="4" height="258" fill="#C58B62"/>
   <text x="54" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#C58B62">01 // LAUNCHERS &amp; UI</text>
   <text x="54" y="138" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#E5E7EB">Batch + React Frontend</text>
-  <line x1="54" y1="150" x2="348" y2="150" stroke="#C58B62" stroke-width="1.25"/>
-  <rect x="260" y="100" width="92" height="22" rx="4" fill="#C58B62"/>
-  <text x="306.0" y="115" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#151515">LAUNCHERS</text>
+  <line x1="54" y1="150" x2="338" y2="150" stroke="#C58B62" stroke-width="1.25"/>
+  <rect x="250" y="100" width="92" height="22" rx="4" fill="#C58B62"/>
+  <text x="296.0" y="115" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#151515">LAUNCHERS</text>
   <text x="54" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">install_dependencies.bat</text>
   <text x="54" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">start_server.bat (Ports 8000/5173)</text>
   <text x="54" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">frontend/ (React + Vite)</text>
   <text x="54" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">3 Commits by santhosh kumar</text>
   <text x="54" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">Date: 2026-09-03</text>
-  <rect x="442" y="92" width="340" height="290" rx="12" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
-  <rect x="436" y="86" width="340" height="290" rx="12" fill="#151515" stroke="#C58B62" stroke-width="2.25"/>
-  <rect x="436" y="102" width="4" height="258" fill="#C58B62"/>
-  <text x="454" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#C58B62">02 // API &amp; DUPLICATION</text>
-  <text x="454" y="138" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#E5E7EB">Backend + Nested Tree</text>
-  <line x1="454" y1="150" x2="758" y2="150" stroke="#C58B62" stroke-width="1.25"/>
-  <rect x="670" y="100" width="92" height="22" rx="4" fill="#C58B62"/>
-  <text x="716.0" y="115" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#151515">SNAPSHOT</text>
-  <text x="454" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">backend/app/main.py &amp; api/index.py</text>
-  <text x="454" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">65 .py files (AST parse 0 err)</text>
-  <text x="454" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">Contains nested duplicate dir:</text>
-  <text x="454" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">ai-interview-main/... inside</text>
-  <text x="454" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">api/ and backend/ (180 files)</text>
-  <rect x="852" y="92" width="306" height="290" rx="12" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
-  <rect x="846" y="86" width="306" height="290" rx="12" fill="#151515" stroke="#C58B62" stroke-width="2.25"/>
-  <rect x="846" y="102" width="4" height="258" fill="#C58B62"/>
-  <text x="864" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#C58B62">03 // HYGIENE &amp; TARGET</text>
-  <text x="864" y="138" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#E5E7EB">Cleaned &amp; Documented</text>
-  <line x1="864" y1="150" x2="1134" y2="150" stroke="#C58B62" stroke-width="1.25"/>
-  <rect x="1046" y="100" width="92" height="22" rx="4" fill="#C58B62"/>
-  <text x="1092.0" y="115" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#151515">CANONICAL</text>
-  <text x="864" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">76 .pyc files untracked</text>
-  <text x="864" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">.gitignore UTF-8 BOM removed</text>
-  <text x="864" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">Canonical active repository:</text>
-  <text x="864" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">ai-1-to-1-interview (2026-09-08)</text>
-  <text x="864" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">Recommend archive/consolidate</text>
+  <rect x="432" y="92" width="322" height="290" rx="12" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="426" y="86" width="322" height="290" rx="12" fill="#151515" stroke="#C58B62" stroke-width="2.25"/>
+  <rect x="426" y="102" width="4" height="258" fill="#C58B62"/>
+  <text x="444" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#C58B62">02 // API &amp; DUPLICATION</text>
+  <text x="444" y="138" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#E5E7EB">Backend + Nested Tree</text>
+  <line x1="444" y1="150" x2="730" y2="150" stroke="#C58B62" stroke-width="1.25"/>
+  <rect x="642" y="100" width="92" height="22" rx="4" fill="#C58B62"/>
+  <text x="688.0" y="115" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#151515">SNAPSHOT</text>
+  <text x="444" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">backend/app/main.py &amp; api/index.py</text>
+  <text x="444" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">65 .py files (AST parse 0 err)</text>
+  <text x="444" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">Contains nested duplicate dir:</text>
+  <text x="444" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">ai-interview-main/... inside</text>
+  <text x="444" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">api/ and backend/ (180 files)</text>
+  <rect x="862" y="92" width="300" height="290" rx="12" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <rect x="856" y="86" width="300" height="290" rx="12" fill="#151515" stroke="#C58B62" stroke-width="2.25"/>
+  <rect x="856" y="102" width="4" height="258" fill="#C58B62"/>
+  <text x="874" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#C58B62">03 // HYGIENE &amp; TARGET</text>
+  <text x="874" y="138" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#E5E7EB">Cleaned &amp; Documented</text>
+  <line x1="874" y1="150" x2="1138" y2="150" stroke="#C58B62" stroke-width="1.25"/>
+  <rect x="1050" y="100" width="92" height="22" rx="4" fill="#C58B62"/>
+  <text x="1096.0" y="115" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#151515">CANONICAL</text>
+  <text x="874" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">64 .pyc files untracked</text>
+  <text x="874" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">.gitignore UTF-8 BOM removed</text>
+  <text x="874" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">Canonical active repository:</text>
+  <text x="874" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">ai-1-to-1-interview (2026-09-08)</text>
+  <text x="874" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#E5E7EB">Recommend archive/consolidate</text>
 
   <!-- Flow Connectors -->
-  <line x1="366" y1="230" x2="430" y2="230" stroke="#C58B62" stroke-width="2"/>
-  <polygon points="436,230 428,225 428,235" fill="#C58B62"/>
-  <text x="401.0" y="220" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#C58B62">STARTS</text>
-  <line x1="776" y1="230" x2="840" y2="230" stroke="#C58B62" stroke-width="2"/>
-  <polygon points="846,230 838,225 838,235" fill="#C58B62"/>
-  <text x="811.0" y="220" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#C58B62">SUPERSEDED BY</text>
+  <line x1="356" y1="230" x2="420" y2="230" stroke="#C58B62" stroke-width="2"/>
+  <polygon points="426,230 418,225 418,235" fill="#C58B62"/>
+  <text x="391.0" y="220" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#C58B62">STARTS</text>
+  <line x1="748" y1="230" x2="850" y2="230" stroke="#C58B62" stroke-width="2"/>
+  <polygon points="856,230 848,225 848,235" fill="#C58B62"/>
+  <text x="802.0" y="207" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#C58B62">SUPERSEDED</text>
+  <text x="802.0" y="220" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#C58B62">BY</text>
 </svg>
