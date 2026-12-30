@@ -1,74 +1,111 @@
-# 1 to 1 Interview — AI-Powered 1-to-1 Candidate Assessment Platform
+<p align="center">
+  <img src="docs/assets/banner.svg" alt="new-interview — Obsidian Copper Banner" width="100%" />
+</p>
 
-An enterprise-grade AI interview preparation and assessment platform designed to conduct realistic 1-to-1 interviews with natural Indian English voice interaction, prominent candidate live webcam, beginner-friendly difficulty stratification, ATS resume scanning, multi-rubric evaluation (STAR framework), and adaptive weak-skill mastery.
+# new-interview
 
----
-
-## 🌟 Core Features
-
-1. **Dual Entry Modes**:
-   - **Resume-Based AI Interview**: Upload PDF/DOCX resumes, extract candidate skills/projects, calculate 0–100 ATS compatibility score, and generate questions tailored to the candidate's actual background.
-   - **Direct Role-Based Interview**: Instant mock practice across **20+ curated job roles** (Full Stack, Backend, Frontend, Cloud/DevOps, AI/ML, Data Scientist, Cybersecurity Analyst, etc.).
-2. **Realistic AI Interview Chamber**:
-   - **AI Interviewer Avatar**: Professional animated human interviewer avatar with dynamic states (Speaking, Listening, Thinking, Greeting).
-   - **Large Live Candidate Webcam**: Direct video feed (`getUserMedia`) with mic & camera toggles, live audio wave visualizer, and resilient audio fallback.
-   - **Natural Indian English Voice**: Clear Indian English pronunciation at a moderate 0.90x pace with Speech-to-Text (STT) recognition.
-   - **"Start Voice Recognition" Button**: Dedicated button for manual and continuous hands-free speech input with silence auto-submit.
-   - **Thinking Breather Timer**: Say *"Give me some time"* or click *"Give Me More Time"* to activate a 30s pause without score penalties.
-   - **Skip Question**: Say *"I don't know"* or click *"Skip Question"* for seamless progression.
-3. **Calibrated Difficulty Stratification**:
-   - **Beginner**: Easy, fundamental concepts (e.g. *"What is HTML?"*, *"What is an API?"*, *"Why do we use databases?"*).
-   - **Intermediate**: Practical application and basic connections.
-   - **Advanced**: Architecture, security, and performance.
-   - **Expert**: High-scale distributed systems and disaster recovery.
-4. **6-Dimension Evaluation & STAR Feedback**:
-   - Technical Knowledge, Problem Solving, Communication, HR/Behavioral Performance, Resume Competency Match, and Role Alignment.
-   - Question-by-question review with ideal model answers.
-5. **Dashboard & History**:
-   - Score trends, skill matrix tracking, weak areas practice, and recent interview scorecards with direct review links.
+> **Duplicate Variant Notice:** This repository (`rohith45637/new-interview`, `3` commits on `2026-09-03` by `santhosh kumar`) is a teammate-contributed snapshot of the AI 1-to-1 Interview platform featuring Windows `.bat` convenience launchers (`install_dependencies.bat`, `start_server.bat`).
+>
+> For the active, canonical codebase (18 commits through `2026-09-08`, without nested duplicate subtrees), see **[`rohith45637/ai-1-to-1-interview`](https://github.com/rohith45637/ai-1-to-1-interview)**.
 
 ---
 
-## 🚀 Quick Start Guide
+## Overview & Problem Statement
 
-### Prerequisites
-- Python 3.10+
-- Node.js 18+ and npm
+`new-interview` packages the FastAPI + React + Gemini AI 1-to-1 Interview platform with one-click Windows batch scripts (`install_dependencies.bat` and `start_server.bat`) to simplify local setup across `http://127.0.0.1:8000` and `http://localhost:5173`.
 
-### 1. Start the FastAPI Backend
-```bash
-cd backend
-python -m venv venv
-.\venv\Scripts\activate
-pip install -r requirements.txt
-python -m uvicorn app.main:app --reload --port 8000
+---
+
+## Key Features
+
+- **Windows Convenience Launchers:**
+  - `install_dependencies.bat`: Verifies Python/Node, copies `backend/.env.example` to `backend/.env` if missing, installs `backend/requirements.txt`, and runs `npm install` in `frontend/`.
+  - `start_server.bat`: Starts FastAPI (`uvicorn app.main:app --port 8000`) and Vite (`npm run dev`) in separate command windows and opens `http://localhost:5173`.
+- **Core AI Interview Platform:** Dual resume/role entry modes, ATS scoring, Web Speech API interaction, webcam feed, and 6-dimension STAR evaluation (`backend/app/`, `frontend/src/`).
+
+---
+
+## Tech Stack
+
+<p align="center">
+  <img src="docs/assets/tech-card.svg" alt="new-interview — Verified Stack & Hygiene Fixes" width="100%" />
+</p>
+
+---
+
+## Verified Architecture & Structural Note
+
+<p align="center">
+  <img src="docs/assets/architecture.svg" alt="new-interview — Architecture & Duplication Map" width="100%" />
+</p>
+
+> **Structural Note:** `api/` and `backend/` also contain an extra nested duplicate folder (`ai-interview-main/ai-1-to-1-interview-vercel-ready/ai-1-to-1-interview-main/...`). Application entrypoints run from the top-level `backend/app/main.py`, `api/index.py`, and `frontend/`.
+
+---
+
+## Verification & Hygiene Evidence
+
+| Check | Scope | Observed Result |
+| :--- | :--- | :--- |
+| **Python Syntax** | Byte-level `ast.parse` across all `65` `.py` files | **0 syntax errors** (`16` model/parser files contain a leading UTF-8 BOM `\ufeff`) |
+| **Bytecode Hygiene** | `git rm --cached` on tracked `*.pyc` files | **Untracked `64` committed `.pyc` files** across `api/` and `backend/` on `redesign/obsidian-copper` |
+| **`.gitignore` Hygiene** | Removed leading UTF-8 BOM (`\ufeff`) | Replaced with clean UTF-8 `.gitignore` covering `**/__pycache__/`, `*.py[cod]`, `.env*`, `*.db`, `node_modules/` |
+| **Backend Tests** | `backend/tests/test_interview_system.py` | Not executed locally without virtualenv; global Python collection failed on missing `pypdf` |
+
+---
+
+## Development Timeline (`git log`)
+
+| Date | Commit | Author | Summary |
+| :--- | :--- | :--- | :--- |
+| `2026-09-03` | `8d9c3ee` | `santhosh kumar` | Initial commit |
+| `2026-09-03` | `e04ee43` | `santhosh kumar` | Organize directory structure and add `.gitignore` |
+| `2026-09-03` | `ef30582` | `santhosh kumar` | Add `install_dependencies.bat` and `start_server.bat` launchers |
+
+---
+
+## Installation & Usage
+
+### Windows Batch Launchers
+```bat
+install_dependencies.bat
+start_server.bat
 ```
-*Backend runs on `http://localhost:8000` (Swagger docs at `http://localhost:8000/docs`)*
 
-### 2. Start the React Frontend
+### Manual Setup (Cross-Platform)
 ```bash
+# Backend
+cd backend
+python -m venv .venv
+# Windows PowerShell: .\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+cp .env.example .env
+python -m uvicorn app.main:app --reload --port 8000
+
+# Frontend (new terminal)
 cd frontend
-npm install
+npm ci
 npm run dev
 ```
-*Frontend runs on `http://localhost:5173`*
 
 ---
 
-## 🔑 Environment Configuration
+## Troubleshooting & Consolidation Recommendation
 
-Create a `.env` file in `backend/` (or copy from `backend/.env.example`):
-```env
-GEMINI_API_KEY=your_gemini_api_key_here
-DATABASE_URL=sqlite:///./interview.db
-ENVIRONMENT=development
-CORS_ORIGINS=http://localhost:5173,http://localhost:3000
-```
+- **Previously tracked `.pyc` files & BOM `.gitignore`:** Older commits tracked `cpython-312` `.pyc` files because `.gitignore` started with a UTF-8 BOM (`\ufeffnode_modules/`) and only listed shallow `__pycache__/` patterns. Both are fixed on `redesign/obsidian-copper`.
+- **Consolidation:** Keep `new-interview` unpinned and archive/consolidate with [`rohith45637/ai-1-to-1-interview`](https://github.com/rohith45637/ai-1-to-1-interview) once approved, preserving attribution to `santhosh kumar`.
 
 ---
 
-## 🧪 Running Automated Tests
-```bash
-cd backend
-pytest tests/test_interview_system.py
-```
+## Security Considerations
+
+- See [SECURITY.md](SECURITY.md) for reporting vulnerabilities (`rohiithsaravanakumar@gmail.com`).
+- Ensure `backend/.env` remains untracked and `GEMINI_API_KEY` is never committed.
+- CI and Dependabot are configured in [`.github/workflows/ci.yml`](.github/workflows/ci.yml) and [`.github/dependabot.yml`](.github/dependabot.yml).
+
+---
+
+## Attribution
+
+- Teammate & commit author: **santhosh kumar** (`sant20062006@gmail.com`) — attribution preserved in full.
+- Repository owner: **Rohith S.** (`rohith45637`).
